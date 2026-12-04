@@ -1,0 +1,137 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.applooma",
+    "module": "rtc-android",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.applooma",
+          "module": "rtc-core-android",
+          "version": {
+            "requires": "3.0.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rtc-android-1.0.0.aar",
+          "url": "rtc-android-1.0.0.aar",
+          "size": 641217,
+          "sha512": "4843e6753da60f7bd53dae688cf9d0d71069e11222d613dca677e2150e615a7c5d26a39b87f9d0afe11ef6cd985a694a7e564359390129e0e6954aa36eebaaa2",
+          "sha256": "64ceba03990743e9b1011627a9a64c861f74a1a40f1306379144d8f3ec4d0d7f",
+          "sha1": "a370f484b2a638fcb9eba1e43007ab0fdb33209a",
+          "md5": "f7f984f7f81b6e5fda87c57dee6e08e6"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.8.1"
+          }
+        },
+        {
+          "group": "com.applooma",
+          "module": "rtc-core-android",
+          "version": {
+            "requires": "3.0.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "rtc-android-1.0.0.aar",
+          "url": "rtc-android-1.0.0.aar",
+          "size": 641217,
+          "sha512": "4843e6753da60f7bd53dae688cf9d0d71069e11222d613dca677e2150e615a7c5d26a39b87f9d0afe11ef6cd985a694a7e564359390129e0e6954aa36eebaaa2",
+          "sha256": "64ceba03990743e9b1011627a9a64c861f74a1a40f1306379144d8f3ec4d0d7f",
+          "sha1": "a370f484b2a638fcb9eba1e43007ab0fdb33209a",
+          "md5": "f7f984f7f81b6e5fda87c57dee6e08e6"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "rtc-android-1.0.0-sources.jar",
+          "url": "rtc-android-1.0.0-sources.jar",
+          "size": 168815,
+          "sha512": "b062780d479edab82f07a6ff7056a478ee46126695259d737706c98c2d9e86c1808f81b23e2f19ee83cfadf9336fb61ae50e4580e9bb6f606831e83d7e164af1",
+          "sha256": "b31d60b3584c0c42ff1fda7378f1ad5d91f0c3aafc32ae469cf4756410a2b7a4",
+          "sha1": "38579def4e4c9112be83804131002e2866ca161e",
+          "md5": "330a9f5984fe107b2161db6e31497b03"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "rtc-android-1.0.0-javadoc.jar",
+          "url": "rtc-android-1.0.0-javadoc.jar",
+          "size": 596639,
+          "sha512": "d5b09194511b6724a38652ff16f1579187cd515816d04de9591432917bec3043a199823c80f5d5ec4e0aa0ef9fd0fc75dbddedf9d27dacc4d0c66cfaa09b457a",
+          "sha256": "3809675158ecb47aa435bbbf056d703fa3efbbf546546bdcf83f86e4ab83b715",
+          "sha1": "ca0f7e3e57c2ea4c2a9ed6830e1cb3394fd53e80",
+          "md5": "916f1dda03fd27d229287d134f000a95"
+        }
+      ]
+    }
+  ]
+}
