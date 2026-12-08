@@ -1,0 +1,179 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.applooma",
+    "module": "uikit-android",
+    "version": "0.5.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.applooma",
+          "module": "rtc-android",
+          "version": {
+            "requires": "1.0.1"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2024.09.03"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "uikit-android-0.5.1.aar",
+          "url": "uikit-android-0.5.1.aar",
+          "size": 209706,
+          "sha512": "22a4b6c6e3000e89af6075ba84b187cd2303ad2000c590e7b7c8f4f5886ad3add734044eef38db489fa8b1e3fa7b40185193cc2d7bcdd7a60c077355c620c558",
+          "sha256": "cf949beb6c49a5f32be7faf19dc2cafa318625f11f5afecadb2d8b8104feee90",
+          "sha1": "2783d79b8e2542f6a63d33757b89acbc179add87",
+          "md5": "784485ef996283c4323236639cd6936f"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "androidx.compose.material3",
+          "module": "material3"
+        },
+        {
+          "group": "androidx.compose.material",
+          "module": "material-icons-extended"
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity-compose",
+          "version": {
+            "requires": "1.9.2"
+          }
+        },
+        {
+          "group": "com.applooma",
+          "module": "rtc-android",
+          "version": {
+            "requires": "1.0.1"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2024.09.03"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "uikit-android-0.5.1.aar",
+          "url": "uikit-android-0.5.1.aar",
+          "size": 209706,
+          "sha512": "22a4b6c6e3000e89af6075ba84b187cd2303ad2000c590e7b7c8f4f5886ad3add734044eef38db489fa8b1e3fa7b40185193cc2d7bcdd7a60c077355c620c558",
+          "sha256": "cf949beb6c49a5f32be7faf19dc2cafa318625f11f5afecadb2d8b8104feee90",
+          "sha1": "2783d79b8e2542f6a63d33757b89acbc179add87",
+          "md5": "784485ef996283c4323236639cd6936f"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "uikit-android-0.5.1-sources.jar",
+          "url": "uikit-android-0.5.1-sources.jar",
+          "size": 17213,
+          "sha512": "1427d023379558afdf71b0c2bfe8a006dc2c9bd0ebba11de8c1c9085d4ed459f62bfe37163abafb8d8e36e9e2ff4fd236e12ad5f9587bf02213402b13285a23b",
+          "sha256": "b2357e48cdd868a5d30baaa9e95b9e0245cbaba39820c295e92d65ecb29e0d4e",
+          "sha1": "62806f2402393b3ae22ce71f9bd37af7343f34f6",
+          "md5": "8e5a0137e137ff2ec48723f878458587"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "uikit-android-0.5.1-javadoc.jar",
+          "url": "uikit-android-0.5.1-javadoc.jar",
+          "size": 360659,
+          "sha512": "86af45bdce44ba9f15d3f1dcd8e37e5b0f07eb9b97f83456b4e0764e393d601cb9058cd20014afb6b457a5c70447a2778c171f8af815d0b32a1bf2e6cf2b190a",
+          "sha256": "ac30a5399b184a9e1d5abd63db14cd5c8a665cdf6bcf54c1792023dc4bc4f8b6",
+          "sha1": "41445e009ae4a72c518bd57cd58aacecc5aa1fa9",
+          "md5": "0207413399c6cf93f5ce2bd7dde1f1dd"
+        }
+      ]
+    }
+  ]
+}
